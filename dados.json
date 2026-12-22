@@ -1,8 +1,8 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:17:06-03:00",
+  "atualizado_em": "2026-12-22T19:29:21-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Melhorias IA)",
-  "nao_atualizados": ["Capacidade"],
+  "nao_atualizados": [],
   "features_descartadas": [],
   "estados_sem_grupo": [],
   "impedidos_desde": {},
