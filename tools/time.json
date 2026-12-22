@@ -1,0 +1,22 @@
+{
+  "nome": "Melhorias IA",
+  "time_ado": "Melhorias IA - Outbound Cloud Product",
+  "time_id": "960042fc-be5e-4604-8fb5-8f7eda4b8be6",
+  "tipos_trabalho": [
+    "Task",
+    "Bug",
+    "Bug API",
+    "Bug ABAP"
+  ],
+  "tipos_demanda": [
+    "Product Backlog Item"
+  ],
+  "query_itens": "eefdd268-56d3-4e5e-bf45-3ab82704a488",
+  "queries": {
+    "Impedimentos Fora da Sprint": "61fce311-e089-4088-9684-ed6a53867912",
+    "Bugs": "6e0c757b-2191-41cd-9971-5722864515f4",
+    "Em Refinamento": "b4dc88f0-37cd-4765-aac5-a1568c235fce",
+    "Aguardando Homologação": "ea3c6c6f-9291-4589-9687-5ad03d812a5b",
+    "Aguardando Deploy PRD": "04100a16-4bbf-4a00-8b98-1662b9f07e41"
+  }
+}

@@ -1,0 +1,30 @@
+# dashboard-melhorias-ia-outbound
+
+Painel de acompanhamento das sprints do time Melhorias IA (4TAX-OUTBOUND): https://lemgsp1918.github.io/dashboard-melhorias-ia-outbound/
+
+```
+Azure DevOps → rotina do Claude → dados.json (este repositório) → dashboard
+```
+
+| Arquivo | Função |
+|---|---|
+| `index.html` | A dashboard. Lê `dados.json` ao abrir e nos botões "Atualizar". |
+| `dados.json` | Dados atuais, histórico e data da última atualização. Gerado; não edite à mão. |
+| `tools/gerar_dados.py` | Calcula os indicadores e grava `dados.json`. Só usa a biblioteca padrão do Python 3.9+. |
+| `tools/time.json` | O que é próprio deste time: nome no Azure DevOps, tipos de item e consultas. |
+
+`tools/gerar_dados.py` é igual em dashboard-arquitetura-outbound, dashboard-conector-public-outbound, dashboard-frontend-outbound e
+dashboard-melhorias-ia-outbound. Ao mudar em um, copie para os outros.
+
+## Regras
+
+- Os cartões contam Task, Bug, Bug API, Bug ABAP. Item em "Aguardando Validação HOM" conta como em andamento.
+- O escopo (itens e concluídos) conta Product Backlog Item. Itens do tipo Feature ficam fora da base da sprint.
+- Horas Planejadas começam com a soma das estimativas na primeira medição da sprint, até alguém informar outro valor.
+- Capacidade vem do Azure DevOps: horas por dia divididas pela jornada da seção Config.
+- O histórico vem do `dados.json` anterior. Não apague o arquivo. Dia útil sem execução fica sem ponto no burndown.
+- As medições de 08 a 22/12/2026 foram geradas a partir das leituras guardadas da rotina diária de sprint.
+- Cycle Time, Lead Time, Indicadores de Produto, progresso das features e feriados são informados por pessoas, pela chave `manuais`
+  do `entrada.json` (formato no início de `tools/gerar_dados.py`).
+- O repositório é público. O gerador remove e-mails e recusa gravar se sobrar algum; termos a esconder vão em `ocultar`.
+- Para testar no computador: `python -m http.server` e abra `http://localhost:8000`.
