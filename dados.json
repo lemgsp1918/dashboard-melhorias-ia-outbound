@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:29:21-03:00",
+  "atualizado_em": "2026-12-23T12:39:51-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Melhorias IA)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -13,7 +13,7 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Melhorias%20IA%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Melhorias%20IA/VOUT%2026.12.2", ""],
       ["Data Início", "2026-12-16", ""],
       ["Data Fim", "2026-12-31", ""],
-      ["Dia Atual", 5, ""],
+      ["Dia Atual", 6, ""],
       ["Total de Dias", 11, ""],
       ["Impedimentos (qtd.)", 0, ""],
       ["A Fazer (qtd.)", 4, ""],
@@ -21,7 +21,7 @@
       ["Concluído (qtd.)", 0, ""],
       ["Horas Trabalhadas", 0, ""],
       ["Horas Planejadas", 4, ""],
-      ["% Tempo Decorrido", "45,5%", ""],
+      ["% Tempo Decorrido", "54,5%", ""],
       ["Total de Itens", 4, ""],
       ["% A Fazer", "100,0%", ""],
       ["% Em Andamento", "0,0%", ""],
@@ -38,7 +38,7 @@
       ["D3", 3.2, 4, 0.8],
       ["D4", 2.8, 4, 1.2],
       ["D5", 2.4, 4, 1.6],
-      ["D6", 2.0, "", ""],
+      ["D6", 2.0, 4, 2],
       ["D7", 1.6, "", ""],
       ["D8", 1.2, "", ""],
       ["D9", 0.8, "", ""],
@@ -100,7 +100,8 @@
       ["2026-12-17", "VOUT 26.12.2", 4, 0, 4, 4, 1],
       ["2026-12-18", "VOUT 26.12.2", 4, 0, 4, 4, 1],
       ["2026-12-21", "VOUT 26.12.2", 4, 0, 4, 4, 1],
-      ["2026-12-22", "VOUT 26.12.2", 4, 0, 4, 4, 1]
+      ["2026-12-22", "VOUT 26.12.2", 4, 0, 4, 4, 1],
+      ["2026-12-23", "VOUT 26.12.2", 4, 0, 4, 4, 1]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
