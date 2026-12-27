@@ -24,9 +24,13 @@ dashboard-melhorias-ia-outbound. Ao mudar em um, copie para os outros.
 - Capacidade vem do Azure DevOps: horas por dia divididas pela jornada da seção Config.
 - O histórico vem do `dados.json` anterior. Não apague o arquivo. Dia útil sem execução fica sem ponto no burndown.
 - As medições de 08 a 22/12/2026 foram geradas a partir das leituras guardadas da rotina diária de sprint.
-- Cycle Time, Lead Time, Indicadores de Produto, progresso das features e feriados são informados por pessoas, pela chave `manuais`
+- Cycle Time, Lead Time, Features Entregues no Trimestre e feriados são informados por pessoas, pela chave `manuais`
   do `entrada.json` (formato no início de `tools/gerar_dados.py`).
 - Sprints Anteriores (carry-over) é calculado na virada, comparando com o `dados.json` anterior.
 - Dias em Config > Feriados não contam como dia útil. O campo `folgas_time` do `entrada.json` acrescenta os days off do time.
 - O repositório é público. O gerador remove e-mails e recusa gravar se sobrar algum; termos a esconder vão em `ocultar`.
 - Para testar no computador: `python -m http.server` e abra `http://localhost:8000`.
+
+## Features (aba Produto)
+
+A atualização de hora em hora lê as Features da área do time e os cards filhos diretos. Completude da Feature = cards encerrados ÷ cards filhos, sem os removidos. Completude total = Features concluídas ÷ total. Não é informada à mão.

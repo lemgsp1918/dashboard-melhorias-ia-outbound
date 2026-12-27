@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T14:58:37-03:00",
+  "atualizado_em": "2026-12-27T10:09:17-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Melhorias IA)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -64,15 +64,16 @@
       ["Aguardando Deploy PRD", 0]
     ],
     "Indicadores de Produto": [
-      ["Indicador", "Valor Atual", "Meta", "Unidade"],
-      ["Percentual de Completude de Features", "", 100, "%"],
-      ["Features Entregues no Trimestre", "", "", "itens"]
+      ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
+      ["Total de Features", 3, "", "", "0 concluídas, 3 em aberto"],
+      ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 3 Features concluídas. Cards encerrados: 1 de 7"],
+      ["Features Entregues no Trimestre", "", "", "itens", ""]
     ],
     "Features": [
-      ["ID", "Título", "Status", "Progresso", "Link"],
-      [2328, "Agente de Análise Preditiva de Funcionalidades", "Backlog", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2328/?view=edit"],
-      [2329, "Assistente Inteligente para Atendimento N1", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2329/?view=edit"],
-      [2346, "IA - 4tax-Outbound AYA - Especialista em Rejeições", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2346/?view=edit"]
+      ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
+      [2328, "Agente de Análise Preditiva de Funcionalidades", "Backlog", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2328/?view=edit", 0, 0],
+      [2329, "Assistente Inteligente para Atendimento N1", "In Progress", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2329/?view=edit", 0, 0],
+      [2346, "IA - 4tax-Outbound AYA - Especialista em Rejeições", "In Progress", 14, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2346/?view=edit", 1, 7]
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
