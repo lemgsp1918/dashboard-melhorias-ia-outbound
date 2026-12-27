@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:09:17-03:00",
+  "atualizado_em": "2026-12-27T10:22:13-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Melhorias IA)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -67,7 +67,7 @@
       ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
       ["Total de Features", 3, "", "", "0 concluídas, 3 em aberto"],
       ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 3 Features concluídas. Cards encerrados: 1 de 7"],
-      ["Features Entregues no Trimestre", "", "", "itens", ""]
+      ["Features Entregues no Trimestre", 0, "", "itens", "4º trimestre de 2026 (out. a dez.)"]
     ],
     "Features": [
       ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
