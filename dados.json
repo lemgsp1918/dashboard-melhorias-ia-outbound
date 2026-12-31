@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T17:03:51-03:00",
+  "atualizado_em": "2026-12-31T10:29:45-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Melhorias IA)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -10,23 +10,23 @@
   "abas": {
     "Sprint": [
       ["Campo", "Valor", "Observação"],
-      ["Nome da Sprint", "VOUT 26.12.2", ""],
-      ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Melhorias%20IA%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Melhorias%20IA/VOUT%2026.12.2", ""],
-      ["Data Início", "2026-12-16", ""],
-      ["Data Fim", "2026-12-29", ""],
-      ["Dia Atual", 8, ""],
-      ["Total de Dias", 8, ""],
+      ["Nome da Sprint", "VOUT 27.1.1", ""],
+      ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Melhorias%20IA%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Melhorias%20IA/VOUT%2027.1.1", ""],
+      ["Data Início", "2026-12-31", ""],
+      ["Data Fim", "2027-01-12", ""],
+      ["Dia Atual", 0, ""],
+      ["Total de Dias", 7, ""],
       ["Impedimentos (qtd.)", 0, ""],
-      ["A Fazer (qtd.)", 0, ""],
+      ["A Fazer (qtd.)", 6, ""],
       ["Em Andamento (qtd.)", 0, ""],
       ["Concluído (qtd.)", 0, ""],
       ["Horas Trabalhadas", 0, ""],
-      ["Horas Planejadas", 4, ""],
-      ["% Tempo Decorrido", "100,0%", ""],
-      ["Total de Itens", 0, ""],
-      ["% A Fazer", "", ""],
-      ["% Em Andamento", "", ""],
-      ["% Concluído", "", ""],
+      ["Horas Planejadas", 12, ""],
+      ["% Tempo Decorrido", "0,0%", ""],
+      ["Total de Itens", 6, ""],
+      ["% A Fazer", "100,0%", ""],
+      ["% Em Andamento", "0,0%", ""],
+      ["% Concluído", "0,0%", ""],
       ["% Horas Utilizadas", "0,0%", ""]
     ],
     "Impedimentos": [
@@ -34,19 +34,19 @@
     ],
     "Burndown": [
       ["Dia", "Esforço Ideal (horas)", "Esforço Real (horas)", "Desvio (Real - Ideal)"],
-      ["D1", 4, 4, 0],
-      ["D2", 3.4, 4, 0.6],
-      ["D3", 2.9, 4, 1.1],
-      ["D4", 2.3, 4, 1.7],
-      ["D5", 1.7, 4, 2.3],
-      ["D6", 1.1, 4, 2.9],
-      ["D7", 0.6, 4, 3.4],
-      ["D8", 0.0, 0, 0]
+      ["D1", "", "", ""],
+      ["D2", "", "", ""],
+      ["D3", "", "", ""],
+      ["D4", "", "", ""],
+      ["D5", "", "", ""],
+      ["D6", "", "", ""],
+      ["D7", "", "", ""]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
       ["VOUT.26.12.1", 7, 4.25, 0, 2, 6.25, "89%"],
-      ["VOUT 26.12.2", 4, 0, 0, 0, 0, "0%"]
+      ["VOUT 26.12.2", 4, 0, 0, 0, 0, "0%"],
+      ["VOUT 27.1.1", 12, 0, 0, 0, 0, "0%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"]
@@ -76,7 +76,15 @@
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
-      [3297, "4 - Melhoria Base ABAP", "Product Backlog Item", "Done", "Milena Ciribele", "OUTBOUND\\Melhorias IA", "VOUT 26.12.2", 2346, "", "", "", "", "2026-11-03 16:46", "2026-11-17 14:06", "2026-12-16 13:26", "2026-12-02", "2026-12-16 13:26", "", "", "2026-12-16 13:26", 1999791310.0, "", ""]
+      [3865, "5 - Incorporar Base de Conhecimento Técnica ABAP para o Analista de Rejeições (4TAX Resolver)", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 2346, "", "", "", "", "2026-11-24 16:15", "2026-11-25 17:00", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-25 17:00", 1999860873.0, "", ""],
+      [3868, "3 - validar respostas com os cenários documentados", "Task", "To Do", "Lucas Pires", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3865, 1.0, "", 1.0, "", "2026-11-24 16:24", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-24 16:24", "", "", ""],
+      [3875, "4 - Atualizar a Skill com as regras validadas", "Task", "To Do", "Lucas Pires", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3879, 3.0, "", 3.0, "", "2026-11-24 17:49", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-24 17:49", 1000000000.0, "", ""],
+      [3876, "5 - Validar regressão após atualização da Skill", "Task", "To Do", "Lucas Pires", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3879, 2.0, "", 2.0, "", "2026-11-24 17:53", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-24 17:53", 1000000000.0, "", ""],
+      [3877, "6 - Executar Testes Integrados e Homologação do Analista de Rejeições (4TAX Resolver)", "Product Backlog Item", "Pronta para Sprint", "Milena Ciribele", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", "", "", "", "", "", "2026-11-24 17:55", "2026-11-24 17:57", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-12-16 13:24", 1999930437.0, "", ""],
+      [3878, "Teste Integrado Parte 1", "Task", "To Do", "Alécio Silva", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3877, 6.0, "", 6.0, "", "2026-11-24 18:00", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-24 18:00", "", "", ""],
+      [3879, "6 - Curadoria Funcional e Evolução da Skill", "Product Backlog Item", "Pronta para Sprint", "Milena Ciribele", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 2346, "", "", "", "", "2026-11-24 18:17", "2026-12-16 13:25", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-12-16 13:25", "", "", ""],
+      [3904, "Teste Integrado Parte 2", "Task", "To Do", "Alécio Silva", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3877, "", "", "", "", "2026-11-25 17:06", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-11-25 17:06", "", "", ""],
+      [4375, "Planejar teste com o cliente piloto ([cliente])", "Task", "To Do", "", "OUTBOUND\\Melhorias IA", "VOUT 27.1.1", 3877, "", "", "", "", "2026-12-16 11:57", "", "", "2026-12-31", "2026-12-29 18:20", "", "", "2026-12-16 11:57", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -100,8 +108,8 @@
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
       ["Data de referência", "", "Data usada nos cálculos (vazio = hoje). Útil para fechar a Review de uma sprint passada."],
-      ["Data início da sprint", "2026-12-16", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
-      ["Data fim da sprint", "2026-12-29", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data início da sprint", "2026-12-31", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data fim da sprint", "2027-01-12", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
       ["Estados concluídos", "done, closed, concluido, concluida, fechado, finalizado", "Separe por vírgula. Estados que significam \"pronto\"."],
       ["Estados em andamento", "active, in progress, em andamento, em testes técnicos, revisão técnica, doing, em desenvolvimento, em teste, resolved, desenvolvimento, revisão/teste, aguardando testes, aguardando validação hom, aguardando aprovação prd, aprovado para produção, em elaboração tdd, em análise", "Separe por vírgula."],
       ["Estados não iniciados", "new, to do, todo, a fazer, approved, committed, proposed, aberto, pronta para sprint, backlog, aguardando desenvolvimento, análise/refinamento", "Separe por vírgula."],
